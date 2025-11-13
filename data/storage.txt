@@ -1,0 +1,1 @@
+{"1":[{"Address":"anton","Status":"not available"},{"Address":"http://nonexistent.example.com/","Status":"not available"},{"Address":"https://www.wikipedia.org/","Status":"available"},{"Address":"https://hh.ru/","Status":"available"},{"Address":"https://httpbin.org/get","Status":"available"},{"Address":"https://golang.org/","Status":"available"}]}
